@@ -1,0 +1,6 @@
+streamlit>=1.43
+torch
+transformers
+scikit-learn
+joblib
+numpy

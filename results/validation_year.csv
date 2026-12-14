@@ -1,0 +1,13 @@
+max depth,class weights,validation book macro-F1,validation passage accuracy
+1,True,0.375,0.507
+1,False,0.417,0.642
+2,True,0.432,0.507
+2,False,0.518,0.63
+3,True,0.467,0.507
+3,False,0.515,0.568
+4,True,0.467,0.507
+4,False,0.467,0.507
+5,True,0.467,0.507
+5,False,0.467,0.507
+6,True,0.467,0.507
+6,False,0.467,0.507

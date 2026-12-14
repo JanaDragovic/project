@@ -1,0 +1,5 @@
+name masking,learning rate,best epoch,validation book macro-F1,validation passage accuracy
+False,2e-05,3,0.761,0.665
+True,2e-05,2,0.914,0.775
+True,3e-05,1,0.945,0.712
+True,5e-05,2,0.914,0.756

@@ -1,0 +1,6 @@
+model,passage accuracy,passage macro-F1,book accuracy,book macro-F1
+Most common style,0.3,0.115,0.3,0.115
+Publication year,0.6,0.5,0.6,0.5
+Naive Bayes,0.632,0.639,0.767,0.761
+TF-IDF + logistic regression,0.628,0.608,0.7,0.655
+BERT (fine-tuned),0.646,0.651,0.8,0.802

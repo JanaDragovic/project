@@ -1,0 +1,6 @@
+model,romanticism,realism,naturalism,modernism
+Most common style,0.0,0.462,0.0,0.0
+Publication year,0.933,0.429,0.0,0.64
+Naive Bayes,1.0,0.7,0.545,0.8
+TF-IDF + logistic regression,1.0,0.667,0.286,0.667
+BERT (fine-tuned),0.933,0.737,0.769,0.769

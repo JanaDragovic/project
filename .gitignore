@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# System files
+.DS_Store
+
+# Model
+bookera_app/bert_best/
