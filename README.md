@@ -5,7 +5,7 @@ BookEra is the app for predicting whether a passage or a book belongs to romanti
 The app is a small chat page where user pastes a passage or attach a whole book as a .txt file, pick a model
 (Naive Bayes, TF-IDF, BERT, or Compare all), and the app shows the predicted movement with the confidence score of each style.
 
-<img width="3824" height="2120" alt="image" src="https://github.com/user-attachments/assets/4247ccf2-efde-46ab-8cfc-390610642955" />
+<img width="3824" height="2120" alt="image" src="https://github.com/user-attachments/assets/c39ca761-1783-4545-a064-ab66a4ff4b37" />
 
 
 ## Usage 
